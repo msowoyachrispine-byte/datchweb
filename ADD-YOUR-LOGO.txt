@@ -1,0 +1,1 @@
+Put your logo JPG in this folder and name it logo.jpg. Pages use ../IMAGES/logo.jpg.

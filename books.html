@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books Library | DATCH WEB</title>
+<link rel="stylesheet" href="CSS/global.css">
+<link rel="stylesheet" href="CSS/base.css">
+<link rel="stylesheet" href="CSS/books.css">
+<script src="JS/global.js" defer></script>
+<script src="JS/books.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html"><img class="logo-image" src="IMAGES/logo.jpg" alt="DATCH logo"><span>DATCH<small>DATCH WEB</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-expanded="false" aria-label="Open menu">☰</button>
+<nav class="site-nav" id="siteNav">
+<a href="index.html">Home</a><a class="active" href="books.html">Books</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="signin-link" href="auth.html">Sign in / Register</a>
+</nav>
+</header>
+<main class="books-main">
+<section class="books-heading panel-in">
+<span class="eyebrow">DATCH WEB MEMBER LIBRARY</span>
+<h1 class="content-title">Books <span>Library</span></h1>
+<p class="content-copy">Read available PDF books online inside DATCH WEB. Downloading is a separate paid service and requires a passcode issued by the administrator after payment is verified.</p>
+</section>
+<section class="books-access panel-in" id="booksAccess" aria-live="polite">
+<div class="access-icon">▤</div>
+<h2>Checking your account…</h2>
+<p>Please wait while DATCH WEB checks your sign-in status.</p>
+</section>
+<section class="book-results" id="bookResults" hidden>
+<div class="book-toolbar">
+<h2>Available books</h2>
+<input id="bookSearch" type="search" placeholder="Search by title, author or subject" aria-label="Search books">
+</div>
+<div id="bookList" class="book-grid"></div>
+<p id="bookEmpty" class="book-empty" hidden>No books match your search yet.</p>
+</section>
+<section class="reader-panel" id="readerPanel" hidden aria-label="PDF book reader">
+<div class="reader-heading">
+<div><span class="eyebrow">ONLINE READER</span><h2 id="readerTitle">Reading book</h2></div>
+<div class="reader-actions">
+<button type="button" class="reader-button" id="requestDownload">Download with passcode</button>
+<button type="button" class="reader-button secondary" id="closeReader">Close book</button>
+</div>
+</div>
+<p class="reader-note">You are reading this book inside DATCH WEB. To download a copy, use the passcode supplied by the administrator after your download payment is confirmed.</p>
+<div class="pdf-frame-wrap">
+<iframe id="pdfFrame" title="PDF book reader" src="about:blank" referrerpolicy="same-origin"></iframe>
+</div>
+</section>
+</main>
+
+<div class="modal-backdrop" id="passcodeModal" hidden>
+<section class="passcode-modal" role="dialog" aria-modal="true" aria-labelledby="passcodeTitle">
+<button class="modal-close" type="button" id="closePasscode" aria-label="Close">×</button>
+<span class="eyebrow">PAID DOWNLOAD ACCESS</span>
+<h2 id="passcodeTitle">Enter your download passcode</h2>
+<p>Enter the passcode given to you by the DATCH WEB administrator after your payment has been verified.</p>
+<form id="passcodeForm">
+<label for="downloadPasscode">Download passcode</label>
+<input id="downloadPasscode" name="passcode" type="password" autocomplete="one-time-code" required maxlength="100" placeholder="Enter passcode">
+<p class="passcode-error" id="passcodeError" role="alert" hidden></p>
+<div class="modal-actions">
+<button type="submit" class="reader-button" id="confirmDownload">Verify and download</button>
+<button type="button" class="reader-button secondary" id="cancelPasscode">Cancel</button>
+</div>
+</form>
+</section>
+</div>
+
+<footer class="site-footer"><span>© 2026 DATCH WEB</span><span>Membership. Access. Opportunity.</span></footer>
+</body>
+</html>

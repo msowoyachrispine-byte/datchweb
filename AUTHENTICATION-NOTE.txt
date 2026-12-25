@@ -1,0 +1,12 @@
+DATCH WEB AUTHENTICATION STATUS
+--------------------------------
+The sign-in and registration forms are frontend-only previews.
+They do not create users, store passwords, or establish secure sessions.
+The previous browser-local password demonstration has been removed.
+
+Production requirements:
+1. Connect Supabase Auth.
+2. Verify email and configure password reset.
+3. Enforce authorization with database RLS and server-side checks.
+4. Never grant admin access based only on frontend values.
+5. Test anonymous, student and administrator roles before launch.

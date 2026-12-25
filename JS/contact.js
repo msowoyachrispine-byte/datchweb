@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const form=document.getElementById("contactForm");if(!form)return;form.addEventListener("submit",e=>{e.preventDefault();if(!form.reportValidity())return;document.getElementById("formMessage").textContent="Thank you. Message delivery will be available after the secure backend email service is connected.";form.reset();});});
